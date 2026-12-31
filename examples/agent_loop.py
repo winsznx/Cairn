@@ -58,7 +58,7 @@ async def run_turn(
     conversation_history.append({"role": "user", "content": user_message})
 
     response = await client.messages.create(
-        model="claude-sonnet-4-5-20250929",
+        model="claude-sonnet-5-6",
         max_tokens=1024,
         system=system,
         messages=conversation_history,

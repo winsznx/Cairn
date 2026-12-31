@@ -14,9 +14,9 @@ _CONFIG_PATH = Path(__file__).parent.parent / "config.toml"
 
 _DEFAULTS = {
     "classifier": "claude-haiku-4-5-20251001",
-    "evaluator": "claude-sonnet-4-5-20250929",
+    "evaluator": "claude-sonnet-5-6",
     "responder": "claude-opus-4-6",
-    "renderer": "claude-sonnet-4-5-20250929",
+    "renderer": "claude-sonnet-5-6",
 }
 
 
