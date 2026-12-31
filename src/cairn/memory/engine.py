@@ -45,7 +45,7 @@ class MemoryEngine:
         event_log: EventLog,
         graph: IdeaGraph | None = None,
         vector_index: VectorIndex | None = None,
-        classifier_model: str = "claude-sonnet-4-5-20250929",
+        classifier_model: str = "claude-sonnet-5-6",
         resolution_threshold: float = 0.82,
     ) -> None:
         self.event_log = event_log

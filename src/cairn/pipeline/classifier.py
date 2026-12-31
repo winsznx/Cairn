@@ -42,7 +42,7 @@ async def classify_exchange(
     exchange_text: str,
     graph: IdeaGraph,
     source: str = "user",
-    model: str = "claude-sonnet-4-5-20250929",
+    model: str = "claude-sonnet-5-6",
     metrics: SessionMetrics | None = None,
 ) -> list[ClassifiedEvent]:
     """Classify an exchange into typed cognitive events (Stage 1).

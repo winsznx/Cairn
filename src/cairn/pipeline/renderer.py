@@ -522,7 +522,7 @@ async def render_narrative(
     client: AsyncAnthropic,
     graph: IdeaGraph,
     view_type: ViewType = ViewType.CURRENT_STATE,
-    model: str = "claude-sonnet-4-5-20250929",
+    model: str = "claude-sonnet-5-6",
     **kwargs,
 ) -> str:
     """Render a natural language narrative of the graph state.
@@ -571,7 +571,7 @@ async def stream_narrative(
     client: AsyncAnthropic,
     graph: IdeaGraph,
     view_type: ViewType = ViewType.CURRENT_STATE,
-    model: str = "claude-sonnet-4-5-20250929",
+    model: str = "claude-sonnet-5-6",
     **kwargs,
 ) -> AsyncIterator[str]:
     """Stream a natural language narrative of the graph state.
