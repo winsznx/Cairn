@@ -21,7 +21,7 @@ Text input
 Classification has two entry points that share resolve → mutate (`MemoryEngine._resolve_and_mutate`):
 
 - **Same-agent (Claude Code)**: the Stop hook (`scripts/hook_ingest.py`, no Cairn imports) returns `{"decision": "block"}` asking the main Claude session to call the `cairn_classify` MCP tool once per turn. The tool takes a typed `list[ClassifiedEvent]`; its description (`prompts/agent_classify.txt`) carries the classification rules. No separate LLM call and no API key.
-- **Standalone classifier (SDK wrapper, `harness_ingest`)**: `pipeline/classifier.py` makes one tool-use call (`claude-sonnet-4-5-20250929`, prompt `prompts/classifier.txt`) with the exchange text and active nodes as `[{type, text}]`, no IDs.
+- **Standalone classifier (SDK wrapper, `harness_ingest`)**: `pipeline/classifier.py` makes one tool-use call (`claude-sonnet-5-6`, prompt `prompts/classifier.txt`) with the exchange text and active nodes as `[{type, text}]`, no IDs.
 
 Stages:
 
@@ -93,10 +93,10 @@ The repo is the plugin (`.claude-plugin/plugin.json`, `hooks/hooks.json`). `scri
 | Stage | Model |
 |-------|-------|
 | Classifier (Claude Code) | the user's own Claude session, via `cairn_classify` |
-| Classifier (SDK, `harness_ingest`) | `claude-sonnet-4-5-20250929` |
+| Classifier (SDK, `harness_ingest`) | `claude-sonnet-5-6` |
 | Embeddings (default) | `BAAI/bge-small-en-v1.5` via fastembed (local) |
 | Embeddings (optional) | `voyage-3-lite` via Voyage AI (set `VOYAGE_API_KEY`) |
-| Renderer (narrative) | `claude-sonnet-4-5-20250929` |
+| Renderer (narrative) | `claude-sonnet-5-6` |
 
 ## Structured Output
 

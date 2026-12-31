@@ -33,7 +33,7 @@ async def run_conversation(conv: Conversation, client):
         print(f"   Turn {i}: {turn.user[:60]}...")
         try:
             response = await client.messages.create(
-                model="claude-sonnet-4-5-20250929",
+                model="claude-sonnet-5-6",
                 max_tokens=300,
                 messages=[{"role": "user", "content": turn.user}],
             )
